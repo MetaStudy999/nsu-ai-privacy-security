@@ -1,0 +1,22 @@
+# 비공개 자료 (Git 추적 금지)
+/private/
+/drafts-private/
+/evidence-private/
+/lecture-originals/
+/submission-private/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+# 임시 파일
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
