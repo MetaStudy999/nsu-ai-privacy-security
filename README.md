@@ -34,6 +34,15 @@
 
 현재 다음 작업은 [HANDOFF.md](HANDOFF.md)를 확인하고 01단계의 기존 작성 자료와 제출 여부를 확인하는 것이다. 작업 상태는 [STATUS.md](STATUS.md)를 기준으로 관리한다.
 
+## 출판 지원 환경 (기본 제작 시험 완료)
+- [PLUGINS.md](PLUGINS.md): 도구 연결 및 설치 상태
+- [PUBLISHING.md](PUBLISHING.md): Adobe 기반 제작 절차
+- [BOOK_DESIGN.md](BOOK_DESIGN.md): 조판 및 표지 기준
+- [PDF_QUALITY.md](PDF_QUALITY.md): PDF 검수와 2026-12-15 시험 결과
+- [COPYRIGHT.md](COPYRIGHT.md): 저작권 및 연구 윤리
+
+InDesign 로컬 연결·편집 시험과 첨부 PDF의 별도 검증 완료. 실제 부크크 규격 및 출판·제출 상태는 미확인. 추가 설치·개발은 보류한다.
+
 ## 파일 구성
 - `STATUS.md`: 전체 8개 단계의 상태 및 완료 기준
 - `AGENTS.md`: AI 작업 지침
