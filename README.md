@@ -24,6 +24,16 @@
 
 01~04 기존 결과물과 제출 기록 확인 → 05~07 도서 집필·출판 신청 우선 → 08 최종 출판 및 전체 제출 확인. 미완료 과제는 마감과 의존 관계에 따라 보완한다. 이미 완료된 과제는 재작성하지 않는다.
 
+## 과제 집중 운영 문서
+- [ROADMAP.md](ROADMAP.md): 과제 완료 실행 순서
+- [REQUIREMENTS.md](REQUIREMENTS.md): 교수님 요구사항과 미확인 사항
+- [WORKFLOW.md](WORKFLOW.md): AI 역할·엔지니어링·표준 절차
+- [QUALITY.md](QUALITY.md): 검증 및 완료 기준
+- [HANDOFF.md](HANDOFF.md): 작업 맥락 및 다음 작업
+- [SUBMISSION.md](SUBMISSION.md): 제출 및 출판 상태 관리
+
+현재 다음 작업은 [HANDOFF.md](HANDOFF.md)를 확인하고 01단계의 기존 작성 자료와 제출 여부를 확인하는 것이다. 작업 상태는 [STATUS.md](STATUS.md)를 기준으로 관리한다.
+
 ## 파일 구성
 - `STATUS.md`: 전체 8개 단계의 상태 및 완료 기준
 - `AGENTS.md`: AI 작업 지침
